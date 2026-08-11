@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#eee7dc"/>
+  <rect x="90" y="295" width="720" height="110" rx="30" fill="#8b735d"/>
+  <rect x="115" y="210" width="670" height="120" rx="34" fill="#b59a80"/>
+  <rect x="120" y="160" width="170" height="120" rx="24" fill="#c7ad92"/>
+  <rect x="310" y="160" width="170" height="120" rx="24" fill="#c7ad92"/>
+  <rect x="500" y="160" width="170" height="120" rx="24" fill="#c7ad92"/>
+  <rect x="690" y="190" width="95" height="215" rx="28" fill="#9f846b"/>
+  <rect x="115" y="190" width="95" height="215" rx="28" fill="#9f846b"/>
+  <rect x="150" y="405" width="70" height="35" rx="8" fill="#5c4a3d"/>
+  <rect x="680" y="405" width="70" height="35" rx="8" fill="#5c4a3d"/>
+  <text x="450" y="500" font-size="32" text-anchor="middle" fill="#5c4a3d" font-family="Arial">HOUR Sofa 3</text>
+</svg>
