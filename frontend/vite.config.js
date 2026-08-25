@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
+
   server: {
     port: 5173,
     proxy: {
@@ -11,5 +12,11 @@ export default defineConfig({
         changeOrigin: true,
       },
     },
+  },
+
+  preview: {
+    allowedHosts: [
+      'gregarious-youthfulness-production-1b6e.up.railway.app',
+    ],
   },
 })
