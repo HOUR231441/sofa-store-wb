@@ -63,12 +63,6 @@ function getFallbackImage(product) {
           Register
         </a>
 
-        <a
-          className="buy-button"
-          href={`${API_URL}/sofas/${product.slug}`}
-        >
-          View / Buy
-        </a>
       </nav>
       </header>
 
@@ -137,6 +131,12 @@ function getFallbackImage(product) {
                       : 'Out of stock'}
                   </span>
                 </div>
+                <a
+                className="buy-button"
+                href={`${API_URL}/sofas/${product.slug}`}
+              >
+                View / Buy
+              </a>
               </div>
             </article>
           ))}
