@@ -13,7 +13,9 @@ use App\Http\Controllers\ProductController;
 
 Route::post('/language/{locale}', [LanguageController::class, 'update'])->name('language.update');
 
-Route::get('/', [ProductController::class, 'home'])->name('home');
+Route::get('/', function () {
+    return response()->file(public_path('react/index.html'));
+})->name('home');
 Route::get('/sofas', [ProductController::class, 'index'])->name('sofas.index');
 Route::get('/sofas/{product:slug}', [ProductController::class, 'show'])->name('sofas.show');
 
