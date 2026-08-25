@@ -26,15 +26,21 @@ export default function App() {
       })
   }, [])
 
-  function getFallbackImage(imageName) {
-    const match = imageName?.match(/^sofa(\d+)\.png$/)
+const backupImages = [
+  'sofa1.png',
+  'nero-sectional-sofa-hXreUKec.png',
+  'siena-compact-sofa-MwVobrjJ.png',
+  'maris-patio-sofa-ukyxLI8T.png',
+  'breeze-outdoor-sofa-o7F9DFZx.png',
+  'single-sofa-OsdjeOBv.png',
+  'outdoor-sofa-QL0hvBni.png',
+  'nero-sectional-sofa-gfEYJZ1w.png',
+]
 
-    if (match) {
-      return `${API_URL}/images/sofa-${match[1]}.svg`
-    }
-
-    return `${API_URL}/images/sofa-3.svg`
-  }
+function getFallbackImage(product) {
+  const index = (product.id - 1) % backupImages.length
+  return `${API_URL}/images/${backupImages[index]}`
+}
 
   return (
     <main>
@@ -80,10 +86,10 @@ export default function App() {
                 <img
                   src={`${API_URL}/images/${product.image}`}
                   alt={product.name}
-                  onError={(event) => {
-                    event.currentTarget.onerror = null
-                    event.currentTarget.src = getFallbackImage(product.image)
-                  }}
+                                  onError={(event) => {
+                  event.currentTarget.onerror = null
+                  event.currentTarget.src = getFallbackImage(product)
+                }}
                 />
               </div>
 
