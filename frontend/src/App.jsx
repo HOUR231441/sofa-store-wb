@@ -47,11 +47,29 @@ function getFallbackImage(product) {
       <header className="navbar">
         <div className="logo">LK SOFA</div>
 
-        <nav>
-          <a href="#home">Home</a>
-          <a href="#products">Sofas</a>
-          <a href="#about">About</a>
-        </nav>
+              <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Sofas</a>
+
+        <a href={`${API_URL}/cart`}>
+          Cart
+        </a>
+
+        <a href={`${API_URL}/login`}>
+          Login
+        </a>
+
+        <a href={`${API_URL}/register`}>
+          Register
+        </a>
+
+        <a
+          className="buy-button"
+          href={`${API_URL}/sofas/${product.slug}`}
+        >
+          View / Buy
+        </a>
+      </nav>
       </header>
 
       <section className="hero" id="home">
